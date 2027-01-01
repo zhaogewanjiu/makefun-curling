@@ -7,21 +7,26 @@ A full 8-end curling match against the AI in one static HTML file — no network
 - **Aim** with the mouse; the dotted line previews the stone's curl and where it stops.
 - **Power**: hold and release the mouse button to charge (or ↑/↓ to set weight, Enter to throw). The meter is marked at true weights — guard, draw, takeout.
 - **Spin**: A/D sets handle rotation. Spin bends the stone sideways, hardest near the end of its slide as it slows, so aim off your target and let it curl in.
-- **Sweep**: while your stone slides, wiggle the mouse fast, hold the mouse button, or hold Space. Sweeping cuts friction and curl, carries the stone farther and straighter, and polishes a fading brush trail into the ice. A ghost ring shows the projected stop, moving as you sweep.
+- **Sweep**: while your stone slides, wiggle the mouse fast, hold the mouse button, or hold Space. Your two sweepers run with the stone and scrub the ice: sweeping cuts friction and curl, carries the stone farther and straighter, and polishes a wide glossy brush trail into the surface. A ghost ring shows the projected stop, moving as you sweep.
 - Closest stone to the button counts; every stone closer than the opponent's best adds a point. Stones that stop before the far hog line, through the house, or off the side are removed. Scoring hands the hammer (last stone) to the other side; a blank end keeps it.
 
 ## Features
 
 - Real curl physics: lateral force from spin, growing as the stone slows — late break, like real ice
-- Sweeping with visible brushes, friction/curl reduction, and a persistent fading trail
+- Two animated sweepers per team (plus the thrower in the hack) who run with the stone, scrub with visible brushes and frost spray, and lay down a fading brush trail
+- Arena ice: overhead light pools, reflection streaks, skate scratches, in-ice ad boards, centre-ice wordmark
+- Bigger bevelled granite stones with specular highlight, contact shadow, and rotating team handles showing spin
 - Elastic stone-on-stone collisions: guards, draws, takeouts and hit-and-roll emerge naturally
+- **Shot calls**: every delivery is classified and announced — DRAW, GUARD, TAKEOUT, HIT & ROLL, HOGGED — from its contacts and where everything finished
+- **Replay ghost**: the last shot's full path stays on the ice as a dashed line until the next delivery (T toggles it), so you can read the ice and adjust
+- **End-by-end scoreboard table** in the HUD, with the current end highlighted, plus hammer indicator and stones-remaining icons
+- AI opponent at 3 difficulties (Club / League / Skip): draws, guards, takeouts, sweeps its own stones, makes human-sized mistakes, with an "AI is reading the ice" thinking indicator
 - 8 ends, 8 stones per side per end, hammer rule, hog-line and out-of-play removal
-- AI opponent at 3 difficulties (Club / League / Skip): draws, guards, takeouts, sweeps its own stones, makes human-sized mistakes
 - End scoring with measure lines to the button and counting stones highlighted
-- HUD: end, hammer, per-end scoreboard, stones remaining, power/spin meters, stone speed
-- Zoomed house inset ("HOUSE CAM"), pebbled ice, rotating handle markers showing spin
+- Zoomed house inset ("HOUSE CAM"), projected-stop ghost ring, power/spin meters, stone speed
 - Procedural WebAudio: stone rumble, collision clicks, sweep swish (mutable, starts on first input)
 - Tutorial/help overlay (H), pause (P), restart match (R)
+- Demo scenes for screenshots: `game/index.html#aim`, `#sweep`, `#takeout`, `#scoring`
 
 ## Run
 
