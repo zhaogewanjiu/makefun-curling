@@ -1,6 +1,6 @@
-# Button & Brush — Curling
+# Button & Brush — Curling (v3, Tournament Edition)
 
-A full 8-end curling match against the AI in one static HTML file — no network, no libraries, plays offline in desktop Chrome. Open `game/index.html` and throw.
+A full 8-end tournament curling match against the AI in one static HTML file — no network, no libraries, plays offline in desktop Chrome. Open `game/index.html` and throw.
 
 ## How to play
 
@@ -20,6 +20,12 @@ A full 8-end curling match against the AI in one static HTML file — no network
 - **Shot calls**: every delivery is classified and announced — DRAW, GUARD, TAKEOUT, HIT & ROLL, HOGGED — from its contacts and where everything finished
 - **Replay ghost**: the last shot's full path stays on the ice as a dashed line until the next delivery (T toggles it), so you can read the ice and adjust
 - **End-by-end scoreboard table** in the HUD, with the current end highlighted, plus hammer indicator and stones-remaining icons
+- **Tournament mode**: quarterfinal → semifinal → final; win to advance, the AI gets sharper each round
+- **Live win-probability bar** from score, ends left, hammer and house control
+- Pseudo-perspective arena: dot-matrix crowd stands with flags and banners on both edges, floodlight cones, 3D side boards
+- Bigger house (labelled 12/8/4 ft rings) and bigger stones with team equator bands; upright larger sweepers with frost-spray brushes
+- Glowing predicted curl trajectory with landing ring; house cam as a broadcast picture-in-picture that covers nothing important
+- Confetti scoring celebration with counting stones ringed in gold
 - AI opponent at 3 difficulties (Club / League / Skip): draws, guards, takeouts, sweeps its own stones, makes human-sized mistakes, with an "AI is reading the ice" thinking indicator
 - 8 ends, 8 stones per side per end, hammer rule, hog-line and out-of-play removal
 - End scoring with measure lines to the button and counting stones highlighted

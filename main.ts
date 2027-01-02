@@ -1,10 +1,10 @@
-// Button & Brush — Curling (v2): a full 8-end curling match against a 3-difficulty AI in
+// Button & Brush — Curling (v3, tournament edition): a full 8-end tournament curling match against a 3-difficulty AI in
 // one static file (game/index.html, no library, no network, plays offline in desktop
 // Chrome). Late-break curl physics, two animated sweepers scrubbing a glossy brush trail
 // into arena ice (light pools, skate scratches, in-ice ad boards), elastic collisions for
 // guards/draws/takeouts, shot-type calls after every delivery (DRAW / GUARD / TAKEOUT /
 // HIT & ROLL), a replay ghost of the last shot's path, an end-by-end scoreboard table,
-// hammer rule, hog-line removal, measured scoring, house inset, procedural WebAudio.
+// hammer rule, hog-line removal, measured scoring, broadcast house-cam inset, live win-probability bar, tournament ladder (QF/SF/final), confetti scoring celebration, crowd-stand arena, procedural WebAudio.
 // This program hands the entry in: it copies game/ and screenshots/ from beside this file
 // to /output and writes /output/dossier.json with the vendored make.fun library.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
